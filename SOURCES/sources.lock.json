@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "autoconf-2.71.tar.xz",
+      "gost12": "71060c2a34278b670183cf11e8a7ef61fcccf609df9d2ccdf613105096afaa2c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "autoconf-2.71.tar.xz",
+      "remote_url": "https://ftp.gnu.org/gnu/autoconf/autoconf-2.71.tar.xz",
+      "sha256": "f14c83cfebcc9427f2c3cea7258bd90df972d92eb26752da4ddad81c87a0faa4",
+      "size": 1292296,
+      "token": "https://ftp.gnu.org/gnu/autoconf/autoconf-2.71.tar.xz",
+      "wanted": "autoconf-2.71.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "autoconf",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.71-1",
+    "name": "autoconf",
+    "release": "1",
+    "version": "2.71"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "autoconf.spec",
+    "gost12": "dd92aca926e3956728c5b04c9d1637cf5196977ccce03e1d0a0d812548d057d1",
+    "preprocessed_sha256": "f671e2202f7ee69d8be33227795233cd06720dee066ccc95eef0975fa06d78ba",
+    "sha256": "18c5fb10fb2a0acda2a3ce5251fe16848647d2955a8949599d2841cb2f7ddecf"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "autoconf",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.71-1",
+        "old": "2.71-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "autoconf",
+        "old": "autoconf"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.71",
+        "old": "2.71"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "autoconf-2.71.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "18c5fb10fb2a0acda2a3ce5251fe16848647d2955a8949599d2841cb2f7ddecf",
+      "exists_in_core": true,
+      "new_sha256": "18c5fb10fb2a0acda2a3ce5251fe16848647d2955a8949599d2841cb2f7ddecf",
+      "old_lock_sha256": "18c5fb10fb2a0acda2a3ce5251fe16848647d2955a8949599d2841cb2f7ddecf"
+    },
+    "spec_file": "autoconf.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "autoconf",
+  "run_id": "20260427T175349Z"
+}

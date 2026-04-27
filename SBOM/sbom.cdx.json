@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/autoconf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "autoconf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "autoconf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.71-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "18c5fb10fb2a0acda2a3ce5251fe16848647d2955a8949599d2841cb2f7ddecf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e655d12060ed85eb970eb22f5945de6492b5268c8f309bedaee58c653454d1e1"
+        }
+      ],
+      "purl": "pkg:rpm/autoconf@2.71-1",
+      "type": "library",
+      "version": "2.71-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f14c83cfebcc9427f2c3cea7258bd90df972d92eb26752da4ddad81c87a0faa4"
+        }
+      ],
+      "name": "autoconf-2.71.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/autoconf/autoconf-2.71.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "autoconf-2.71.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/autoconf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "autoconf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "autoconf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.71-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "18c5fb10fb2a0acda2a3ce5251fe16848647d2955a8949599d2841cb2f7ddecf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e655d12060ed85eb970eb22f5945de6492b5268c8f309bedaee58c653454d1e1"
+        }
+      ],
+      "purl": "pkg:rpm/autoconf@2.71-1",
+      "type": "library",
+      "version": "2.71-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
